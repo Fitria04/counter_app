@@ -20,8 +20,9 @@ class CounterPage extends StatefulWidget {
   const CounterPage({super.key});
 
   @override
-  _CounterPageState createState() => _CounterPageState();
-}
+  State<CounterPage> createState() => _CounterPageState();
+
+  }
 
 class _CounterPageState extends State<CounterPage> {
   int angka = 0; // mulai dari 0
@@ -45,9 +46,15 @@ class _CounterPageState extends State<CounterPage> {
         ),
       ),
       floatingActionButton: FloatingActionButton(
+        backgroundColor: Colors.blue,
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(30),
+        ),
         onPressed: tambahAngka,
-        child: Icon(Icons.add),
+        child: Icon(Icons.add, color:Colors.white, size: 30),
       ),
+      floatingActionButtonLocation:
+        FloatingActionButtonLocation.centerFloat,
     );
   }
 }
